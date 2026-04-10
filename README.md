@@ -7,6 +7,7 @@ Hafsa Abdinasir Eid
 - HTML
 - CSS
 - Git
+- graphic design 
 
 ## Goals
 - Become a developer
